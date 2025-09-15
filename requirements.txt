@@ -1,0 +1,5 @@
+valkey
+fastapi
+uvicorn[standard]
+websockets
+faker
